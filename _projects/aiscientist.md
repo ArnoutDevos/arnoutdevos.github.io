@@ -50,6 +50,8 @@ Each step of the loop has been done by hand before, including in our own earlier
 
 How good are open models at the questions each field asks its own students? We benchmarked open-weight models on 631 past exams from all 16 ETH departments, graded automatically against the official solutions and rubrics, and measured how much a harness (tools, plans, retrieval, extra calls) adds.
 
+Why only open models? The exams are private: only ETH students and staff can access them, and they are not published. Sending them to commercial model APIs would take them outside ETH, and they could end up in a provider's training data, which would contaminate the benchmark. So every model runs on academic infrastructure instead: the sovereign inference API for open models at CSCS, the Swiss National Supercomputing Centre (part of ETH Zurich), and ETH's Euler cluster.
+
 <figure class="exam-chart">
   <div class="exam-chart-scroll">
 {% include ai-scientist-exam-results.svg %}
@@ -60,7 +62,6 @@ How good are open models at the questions each field asks its own students? We b
 - **Top open models already score about 90%** on text-based exam questions in most departments.
 - **Figures cost the most.** On questions with figures, scores drop by 15 to 20%, and no model can yet draw an answer.
 - **Harness lift shrinks as models get stronger.** Weaker models gain up to +21% from tools, plans or extra calls. Once a model is above 85%, the lift is about zero.
-- **The exams stay at ETH.** They are only accessible to ETH students and staff and are not published. All benchmarked models are open-weight and run on CSCS (ETH Zurich) and ETH's Euler cluster.
 
 Open models tested: GLM 5.3 Flash (320B), DeepSeek V4.1 Flash (552B), Qwen 3.6 / 3.8 (27–35B), Nemotron 3 Super (120B), Gemma 4 (31B), Kimi K2.7 (1T), Mistral Small 3.2 (24B), Apertus 1.5 (8B, 70B), gpt-oss (120B).
 

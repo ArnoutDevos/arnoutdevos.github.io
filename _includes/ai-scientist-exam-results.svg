@@ -1,6 +1,6 @@
 <svg class="exam-chart-svg" viewBox="0 0 790 444" role="img" aria-labelledby="exam-chart-title exam-chart-desc" xmlns="http://www.w3.org/2000/svg" font-size="14">
 <title id="exam-chart-title">Best open-model exam score per ETH department</title>
-<desc id="exam-chart-desc">Biosystems: 192 exams, best score 99.7% (DeepSeek V4.1); Earth &amp; Planetary Sciences: 111 exams, best score 95% (GLM 5.3); Chemistry: 17 exams, best score 94% (GLM 5.3); Biology: 39 exams, best score 93% (GLM 5.3); Physics: 86 exams, best score 93% (Qwen 3.8); Mathematics: 25 exams, best score 92% (GLM 5.3); Mechanical Engineering: 5 exams, best score 92% (Qwen 3.8); Computer Science: 6 exams, best score 90% (DeepSeek V4.1); Environmental Systems: 51 exams, best score 89% (Nemotron 3 Super); Materials: 44 exams, best score 87% (GLM 5.3); Electrical Engineering: 7 exams, best score 70% (DeepSeek V4.1); Civil Engineering: 11 exams, best score 67% (DeepSeek V4.1); Health Sciences: 5 exams, best score 58% (Gemma 4); Architecture: 16 exams, not yet scored; Humanities &amp; Social Sciences: 6 exams, not yet scored; Management: 10 exams, not yet scored.</desc>
+<desc id="exam-chart-desc">Biosystems: 192 exams, best score 99.7% (DeepSeek V4.1); Earth &amp; Planetary Sciences: 111 exams, best score 95% (GLM 5.3); Chemistry: 17 exams, best score 94% (GLM 5.3); Biology: 39 exams, best score 93% (GLM 5.3); Physics: 86 exams, best score 93% (Qwen 3.8); Mathematics: 25 exams, best score 92% (GLM 5.3); Mechanical Engineering: 5 exams, best score 92% (Qwen 3.8); Computer Science: 6 exams, best score 90% (DeepSeek V4.1); Environmental Systems: 51 exams, best score 89% (Nemotron 3 Super); Materials: 44 exams, best score 87% (GLM 5.3); Electrical Engineering: 7 exams, best score 70% (DeepSeek V4.1); Civil Engineering: 11 exams, best score 67% (DeepSeek V4.1); Health Sciences: 5 exams, best score 58% (Gemma 4); Architecture: 16 exams, not yet fully scored; Humanities &amp; Social Sciences: 6 exams, not yet fully scored; Management: 10 exams, not yet fully scored.</desc>
 <g fill="currentColor" fill-opacity="0.6"><text x="262" y="18" text-anchor="end">Exams</text><text x="280" y="18">Best score</text><text x="660" y="18">Best model</text></g>
 <g stroke="currentColor" stroke-opacity="0.15"><line x1="280.0" y1="30" x2="280.0" y2="414"/><line x1="440.0" y1="30" x2="440.0" y2="414"/><line x1="600.0" y1="30" x2="600.0" y2="414"/></g>
 <g fill="currentColor" fill-opacity="0.6" text-anchor="middle"><text x="280.0" y="434">0%</text><text x="440.0" y="434">50%</text><text x="600.0" y="434">100%</text></g>
@@ -45,9 +45,9 @@
 <rect x="280" y="323.5" width="185.6" height="13" rx="3" fill-opacity="0.85"/>
 <text x="473.6" y="335.0">58%</text><text x="660" y="335.0">Gemma 4</text>
 <text x="208" y="359.0" text-anchor="end">Architecture</text><text x="262" y="359.0" text-anchor="end">16</text>
-<text x="280" y="359.0" fill-opacity="0.5">not yet scored</text>
+<text x="280" y="359.0" fill-opacity="0.5">not yet fully scored</text>
 <text x="208" y="383.0" text-anchor="end">Humanities &amp; Social Sciences</text><text x="262" y="383.0" text-anchor="end">6</text>
-<text x="280" y="383.0" fill-opacity="0.5">not yet scored</text>
+<text x="280" y="383.0" fill-opacity="0.5">not yet fully scored</text>
 <text x="208" y="407.0" text-anchor="end">Management</text><text x="262" y="407.0" text-anchor="end">10</text>
-<text x="280" y="407.0" fill-opacity="0.5">not yet scored</text>
+<text x="280" y="407.0" fill-opacity="0.5">not yet fully scored</text>
 </g></svg>
