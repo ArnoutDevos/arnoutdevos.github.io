@@ -1,0 +1,53 @@
+<svg class="exam-chart-svg" viewBox="0 0 760 444" role="img" aria-labelledby="exam-chart-title exam-chart-desc" xmlns="http://www.w3.org/2000/svg" font-size="14">
+<title id="exam-chart-title">Best open-model exam score per ETH department</title>
+<desc id="exam-chart-desc">D-BSSE: 192 exams, best score 99.7% (DeepSeek V4.1); D-EAPS: 111 exams, best score 95% (GLM 5.3); D-CHAB: 17 exams, best score 94% (GLM 5.3); D-BIOL: 39 exams, best score 93% (GLM 5.3); D-PHYS: 86 exams, best score 93% (Qwen 3.8); D-MATH: 25 exams, best score 92% (GLM 5.3); D-MAVT: 5 exams, best score 92% (Qwen 3.8); D-INFK: 6 exams, best score 90% (DeepSeek V4.1); D-USYS: 51 exams, best score 89% (Nemotron 3 Super); D-MATL: 44 exams, best score 87% (GLM 5.3); D-ITET: 7 exams, best score 70% (DeepSeek V4.1); D-BAUG: 11 exams, best score 67% (DeepSeek V4.1); D-HEST: 5 exams, best score 58% (Gemma 4); D-ARCH: 16 exams, not yet scored; D-GESS: 6 exams, not yet scored; D-MTEC: 10 exams, not yet scored.</desc>
+<g fill="currentColor" fill-opacity="0.6"><text x="124" y="18" text-anchor="end">Exams</text><text x="142" y="18">Best score</text><text x="560" y="18">Best model</text></g>
+<g stroke="currentColor" stroke-opacity="0.15"><line x1="142.0" y1="30" x2="142.0" y2="414"/><line x1="322.0" y1="30" x2="322.0" y2="414"/><line x1="502.0" y1="30" x2="502.0" y2="414"/></g>
+<g fill="currentColor" fill-opacity="0.6" text-anchor="middle"><text x="142.0" y="434">0%</text><text x="322.0" y="434">50%</text><text x="502.0" y="434">100%</text></g>
+<g fill="currentColor">
+<text x="66" y="47.0" text-anchor="end">D-BSSE</text><text x="124" y="47.0" text-anchor="end">192</text>
+<rect x="142" y="35.5" width="358.9" height="13" rx="3" fill-opacity="0.85"/>
+<text x="508.9" y="47.0">99.7%</text><text x="560" y="47.0">DeepSeek V4.1</text>
+<text x="66" y="71.0" text-anchor="end">D-EAPS</text><text x="124" y="71.0" text-anchor="end">111</text>
+<rect x="142" y="59.5" width="342.0" height="13" rx="3" fill-opacity="0.85"/>
+<text x="492.0" y="71.0">95%</text><text x="560" y="71.0">GLM 5.3</text>
+<text x="66" y="95.0" text-anchor="end">D-CHAB</text><text x="124" y="95.0" text-anchor="end">17</text>
+<rect x="142" y="83.5" width="338.4" height="13" rx="3" fill-opacity="0.85"/>
+<text x="488.4" y="95.0">94%</text><text x="560" y="95.0">GLM 5.3</text>
+<text x="66" y="119.0" text-anchor="end">D-BIOL</text><text x="124" y="119.0" text-anchor="end">39</text>
+<rect x="142" y="107.5" width="334.8" height="13" rx="3" fill-opacity="0.85"/>
+<text x="484.8" y="119.0">93%</text><text x="560" y="119.0">GLM 5.3</text>
+<text x="66" y="143.0" text-anchor="end">D-PHYS</text><text x="124" y="143.0" text-anchor="end">86</text>
+<rect x="142" y="131.5" width="334.8" height="13" rx="3" fill-opacity="0.85"/>
+<text x="484.8" y="143.0">93%</text><text x="560" y="143.0">Qwen 3.8</text>
+<text x="66" y="167.0" text-anchor="end">D-MATH</text><text x="124" y="167.0" text-anchor="end">25</text>
+<rect x="142" y="155.5" width="331.2" height="13" rx="3" fill-opacity="0.85"/>
+<text x="481.2" y="167.0">92%</text><text x="560" y="167.0">GLM 5.3</text>
+<text x="66" y="191.0" text-anchor="end">D-MAVT</text><text x="124" y="191.0" text-anchor="end">5</text>
+<rect x="142" y="179.5" width="331.2" height="13" rx="3" fill-opacity="0.85"/>
+<text x="481.2" y="191.0">92%</text><text x="560" y="191.0">Qwen 3.8</text>
+<text x="66" y="215.0" text-anchor="end">D-INFK</text><text x="124" y="215.0" text-anchor="end">6</text>
+<rect x="142" y="203.5" width="324.0" height="13" rx="3" fill-opacity="0.85"/>
+<text x="474.0" y="215.0">90%</text><text x="560" y="215.0">DeepSeek V4.1</text>
+<text x="66" y="239.0" text-anchor="end">D-USYS</text><text x="124" y="239.0" text-anchor="end">51</text>
+<rect x="142" y="227.5" width="320.4" height="13" rx="3" fill-opacity="0.85"/>
+<text x="470.4" y="239.0">89%</text><text x="560" y="239.0">Nemotron 3 Super</text>
+<text x="66" y="263.0" text-anchor="end">D-MATL</text><text x="124" y="263.0" text-anchor="end">44</text>
+<rect x="142" y="251.5" width="313.2" height="13" rx="3" fill-opacity="0.85"/>
+<text x="463.2" y="263.0">87%</text><text x="560" y="263.0">GLM 5.3</text>
+<text x="66" y="287.0" text-anchor="end">D-ITET</text><text x="124" y="287.0" text-anchor="end">7</text>
+<rect x="142" y="275.5" width="252.0" height="13" rx="3" fill-opacity="0.85"/>
+<text x="402.0" y="287.0">70%</text><text x="560" y="287.0">DeepSeek V4.1</text>
+<text x="66" y="311.0" text-anchor="end">D-BAUG</text><text x="124" y="311.0" text-anchor="end">11</text>
+<rect x="142" y="299.5" width="241.2" height="13" rx="3" fill-opacity="0.85"/>
+<text x="391.2" y="311.0">67%</text><text x="560" y="311.0">DeepSeek V4.1</text>
+<text x="66" y="335.0" text-anchor="end">D-HEST</text><text x="124" y="335.0" text-anchor="end">5</text>
+<rect x="142" y="323.5" width="208.8" height="13" rx="3" fill-opacity="0.85"/>
+<text x="358.8" y="335.0">58%</text><text x="560" y="335.0">Gemma 4</text>
+<text x="66" y="359.0" text-anchor="end">D-ARCH</text><text x="124" y="359.0" text-anchor="end">16</text>
+<text x="142" y="359.0" fill-opacity="0.5">not yet scored</text>
+<text x="66" y="383.0" text-anchor="end">D-GESS</text><text x="124" y="383.0" text-anchor="end">6</text>
+<text x="142" y="383.0" fill-opacity="0.5">not yet scored</text>
+<text x="66" y="407.0" text-anchor="end">D-MTEC</text><text x="124" y="407.0" text-anchor="end">10</text>
+<text x="142" y="407.0" fill-opacity="0.5">not yet scored</text>
+</g></svg>

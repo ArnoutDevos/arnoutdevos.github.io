@@ -46,6 +46,26 @@ Each step of the loop has been done by hand before, including in our own earlier
 - **Reproducibility.** Independently re-implementing and re-running a published method (<a href="#ref-devos2019" class="cite">Devos et al., 2019</a>) is error elimination by hand; in that case it led the original authors to update their paper and release code. It is exactly the check we now want to automate.
 - **Deployment across disciplines.** In ETH's [Data Science Lab](/teaching/), student teams take on machine-learning problems "in the wild", posed by domain experts in academia, industry, and startups across fields. That is the grounding an AI Scientist needs: real problems, real data, and someone who can judge the answer.
 
+## First results: ETH exams across 16 departments
+
+How good are open models at the questions each field asks its own students? In the autumn 2026 [Data Science Lab](/teaching/), 16 student teams each took one ETH department. They benchmarked open-weight models on that department's past exams, graded automatically against the official solutions and rubrics, and built harnesses (tools, plans, retrieval, extra calls) around the models.
+
+<figure class="exam-chart">
+  <div class="exam-chart-scroll">
+{% include ai-scientist-exam-results.svg %}
+  </div>
+  <figcaption>Best open-model score per department, preliminary (November 2026). Each team uses its own pipeline and grader, so compare within a row, not across rows. Exams: exams in each team's dataset, 631 in total.</figcaption>
+</figure>
+
+- **Top open models already score about 90%** on text-based exam questions in most departments.
+- **Figures cost the most.** On questions with figures, scores drop by 15 to 20%, and no model can yet draw an answer.
+- **Harness lift shrinks as models get stronger.** Weaker models gain up to +21% from tools, plans or extra calls. Once a model is above 85%, the lift is about zero. One automatic harness search (<a href="#ref-lee2026" class="cite">Lee et al., 2026</a>) took architecture exams from 26% to 38%.
+- **The exams stay at ETH.** They are only accessible to ETH students and staff and are not published. All benchmarked models are open-weight and run on CSCS (ETH Zurich) and ETH's Euler cluster.
+
+Open models tested: GLM 5.3 Flash (320B), DeepSeek V4.1 Flash (552B), Qwen 3.6 / 3.8 (27–35B), Nemotron 3 Super (120B), Gemma 4 (31B), Kimi K2.7 (1T), Mistral Small 3.2 (24B), Apertus 1.5 (8B, 70B), gpt-oss (120B).
+
+<p class="exam-contributors">A. Devos (lead), B. Bhawana, L. Borovina, L. Charvillat, K. Chau, L. Chimienti, V. Ciuperceanu, B. Croso, M. Di Sabatino, S. Ergatoudi, A. Fauret, E. Felvinczi, Q. Gao, T. Hamprecht, L. Hof, N. Jungck, J. Lafuente Baeza, T. Le Fur, M. Llull, K. Mandon, I. Popescu, A. L. Ravi Shankar Geetha, W. Remy, P. Rheinboldt, D. Russica, D. Švažas, K. Sycheva, R. Tipurita, D. Vuijk, Y. Yang, M. Yavorskyi, A. Zghal, X. Zhan, Q. Zheng.</p>
+
 ## Design choices
 
 - **Large-scale.** Research is an iterative, embarrassingly parallel search over hypotheses and experiments, so the system is designed to run and judge thousands of them concurrently — on CSCS's Alps supercomputer, with the distributed training and inference skills taught in ETH's [Large-Scale AI Engineering](/projects/largescaleaiengineering/) course.

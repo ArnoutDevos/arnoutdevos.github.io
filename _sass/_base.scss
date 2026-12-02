@@ -1659,6 +1659,35 @@ ul.references {
   }
 }
 
+// AI Scientist exam results chart (inline SVG, follows the text colour in light and dark mode)
+
+.exam-chart {
+  margin: 1.5rem 0 1.75rem;
+  color: var(--global-text-color);
+
+  .exam-chart-scroll {
+    overflow-x: auto;
+  }
+
+  svg {
+    display: block;
+    width: 100%;
+    min-width: 560px; // keep labels legible on phones; scrolls sideways instead
+    height: auto;
+  }
+
+  figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.85rem;
+    color: var(--global-text-color-light);
+  }
+}
+
+.exam-contributors {
+  font-size: 0.85rem;
+  color: var(--global-text-color-light);
+}
+
 // Homepage motto in the subtitle: inline on wide screens, its own line on phones
 
 .post-header .desc .motto {
