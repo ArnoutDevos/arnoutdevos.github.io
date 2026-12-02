@@ -17,6 +17,18 @@ $(document).ready(function () {
   });
   $("a").removeClass("waves-effect waves-light");
 
+  // section links, like Wikipedia: a "#" next to each heading that links to it
+  $(".post article").find("h2[id], h3[id], h4[id]").each(function () {
+    $(this).append(
+      $("<a>", {
+        class: "heading-anchor",
+        href: "#" + this.id,
+        "aria-label": "Link to this section",
+        text: "#",
+      })
+    );
+  });
+
   // bootstrap-toc
   if ($("#toc-sidebar").length) {
     // remove related publications years from the TOC

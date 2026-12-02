@@ -1,0 +1,46 @@
+<svg class="exam-chart-svg" viewBox="0 0 790 310" role="img" aria-labelledby="exam-ablation-title exam-ablation-desc" xmlns="http://www.w3.org/2000/svg" font-size="14">
+<title id="exam-ablation-title">Where strong open models lose points on civil engineering exams: figures and kinds of answer</title>
+<desc id="exam-ablation-desc">Share of the maximum points. no figures: 88% earned, 11% lost on wrong or partial answers, 1% lost on empty answers (1,080 answers); figures in the question: 54% earned, 17% lost on wrong or partial answers, 29% lost on empty answers (1,016 answers); the solution is a figure: 33% earned, 25% lost on wrong or partial answers, 42% lost on empty answers (344 answers); an explanation only: 86% earned, 12% lost on wrong or partial answers, 2% lost on empty answers (746 answers); multiple choice: 70% earned, 15% lost on wrong or partial answers, 15% lost on empty answers (268 answers); a calculation: 56% earned, 17% lost on wrong or partial answers, 27% lost on empty answers (1,136 answers); a drawing: 38% earned, 22% lost on wrong or partial answers, 40% lost on empty answers (290 answers).</desc>
+<g fill="currentColor"><rect x="280" y="8" width="12" height="12" fill-opacity="0.85"/><text x="298" y="19">earned</text><rect x="360" y="8" width="12" height="12" fill-opacity="0.45"/><text x="378" y="19">lost: wrong or partial</text><rect x="535" y="8" width="12" height="12" fill-opacity="0.15"/><text x="553" y="19">lost: empty (time or token limit)</text></g>
+<g fill="currentColor" fill-opacity="0.6"><text x="262" y="52" text-anchor="end">Answers</text><text x="280" y="52">Share of the maximum points</text></g>
+<g stroke="currentColor" stroke-opacity="0.15"><line x1="280.0" y1="64" x2="280.0" y2="280"/><line x1="440.0" y1="64" x2="440.0" y2="280"/><line x1="600.0" y1="64" x2="600.0" y2="280"/></g>
+<g fill="currentColor" fill-opacity="0.6" text-anchor="middle"><text x="280.0" y="300">0%</text><text x="440.0" y="300">50%</text><text x="600.0" y="300">100%</text></g>
+<g fill="currentColor">
+<text x="208" y="70" text-anchor="end" font-weight="700">Figures</text>
+<rect x="280.0" y="80.5" width="281.6" height="15" fill-opacity="0.85"/>
+<rect x="561.6" y="80.5" width="35.2" height="15" fill-opacity="0.45"/>
+<rect x="596.8" y="80.5" width="3.2" height="15" fill-opacity="0.15"/>
+<text x="208" y="92.5" text-anchor="end">no figures</text><text x="262" y="92.5" text-anchor="end" fill-opacity="0.6">1,080</text>
+<text x="288" y="92.5" style="fill: var(--global-bg-color)">88%</text>
+<rect x="280.0" y="104.5" width="172.8" height="15" fill-opacity="0.85"/>
+<rect x="452.8" y="104.5" width="54.4" height="15" fill-opacity="0.45"/>
+<rect x="507.2" y="104.5" width="92.8" height="15" fill-opacity="0.15"/>
+<text x="208" y="116.5" text-anchor="end">figures in the question</text><text x="262" y="116.5" text-anchor="end" fill-opacity="0.6">1,016</text>
+<text x="288" y="116.5" style="fill: var(--global-bg-color)">54%</text>
+<rect x="280.0" y="128.5" width="105.6" height="15" fill-opacity="0.85"/>
+<rect x="385.6" y="128.5" width="80.0" height="15" fill-opacity="0.45"/>
+<rect x="465.6" y="128.5" width="134.4" height="15" fill-opacity="0.15"/>
+<text x="208" y="140.5" text-anchor="end">the solution is a figure</text><text x="262" y="140.5" text-anchor="end" fill-opacity="0.6">344</text>
+<text x="288" y="140.5" style="fill: var(--global-bg-color)">33%</text>
+<text x="208" y="166" text-anchor="end" font-weight="700">Kind of answer</text>
+<rect x="280.0" y="176.5" width="275.2" height="15" fill-opacity="0.85"/>
+<rect x="555.2" y="176.5" width="38.4" height="15" fill-opacity="0.45"/>
+<rect x="593.6" y="176.5" width="6.4" height="15" fill-opacity="0.15"/>
+<text x="208" y="188.5" text-anchor="end">an explanation only</text><text x="262" y="188.5" text-anchor="end" fill-opacity="0.6">746</text>
+<text x="288" y="188.5" style="fill: var(--global-bg-color)">86%</text>
+<rect x="280.0" y="200.5" width="224.0" height="15" fill-opacity="0.85"/>
+<rect x="504.0" y="200.5" width="48.0" height="15" fill-opacity="0.45"/>
+<rect x="552.0" y="200.5" width="48.0" height="15" fill-opacity="0.15"/>
+<text x="208" y="212.5" text-anchor="end">multiple choice</text><text x="262" y="212.5" text-anchor="end" fill-opacity="0.6">268</text>
+<text x="288" y="212.5" style="fill: var(--global-bg-color)">70%</text>
+<rect x="280.0" y="224.5" width="179.2" height="15" fill-opacity="0.85"/>
+<rect x="459.2" y="224.5" width="54.4" height="15" fill-opacity="0.45"/>
+<rect x="513.6" y="224.5" width="86.4" height="15" fill-opacity="0.15"/>
+<text x="208" y="236.5" text-anchor="end">a calculation</text><text x="262" y="236.5" text-anchor="end" fill-opacity="0.6">1,136</text>
+<text x="288" y="236.5" style="fill: var(--global-bg-color)">56%</text>
+<rect x="280.0" y="248.5" width="121.6" height="15" fill-opacity="0.85"/>
+<rect x="401.6" y="248.5" width="70.4" height="15" fill-opacity="0.45"/>
+<rect x="472.0" y="248.5" width="128.0" height="15" fill-opacity="0.15"/>
+<text x="208" y="260.5" text-anchor="end">a drawing</text><text x="262" y="260.5" text-anchor="end" fill-opacity="0.6">290</text>
+<text x="288" y="260.5" style="fill: var(--global-bg-color)">38%</text>
+</g></svg>

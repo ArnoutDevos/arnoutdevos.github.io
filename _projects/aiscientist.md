@@ -44,35 +44,22 @@ Each step of the loop has been done by hand before, including in our own earlier
 
 - **Pre-registration.** Committing the hypothesis and experimental plan *before* seeing results, and having them reviewed on that basis (<a href="#ref-devos2021" class="cite">Devos &amp; Dandi, 2021</a>), is the tentative-theory step made explicit. An AI Scientist should be held to the same standard: a plan that can be inspected before it runs.
 - **Reproducibility.** Independently re-implementing and re-running a published method (<a href="#ref-devos2019" class="cite">Devos et al., 2019</a>) is error elimination by hand; in that case it led the original authors to update their paper and release code. It is exactly the check we now want to automate.
-- **Deployment across disciplines.** In ETH's [Data Science Lab](/teaching/), student teams take on machine-learning problems "in the wild", posed by domain experts in academia, industry, and startups across fields. That is the grounding an AI Scientist needs: real problems, real data, and someone who can judge the answer.
+- **Deployment across disciplines.** In my course [Data Science Lab](/teaching/) at ETH Zurich, student teams take on machine-learning problems "in the wild", posed by domain experts in academia, industry, and startups across fields. That is the grounding an AI Scientist needs: real problems, real data, and someone who can judge the answer.
 
-## First results: ETH exams across 16 departments
+## Step one: evaluating AI on science tasks {#exam-results}
 
-How good are open models at the questions each field asks its own students? We benchmarked open-weight models on 631 past exams from all 16 ETH departments, graded automatically against the official solutions and rubrics, and measured how much a harness (tools, plans, retrieval, extra calls) adds.
-
-Why only open models? The exams are private: only ETH students and staff can access them, and they are not published. Sending them to commercial model APIs would take them outside ETH, and they could end up in a provider's training data, which would contaminate the benchmark. So every model runs on academic infrastructure instead: the sovereign inference API for open models at CSCS, the Swiss National Supercomputing Centre.
+Before automating research in a field, we measure how well AI already handles it. We benchmarked open models on 631 non-public past exams from all 16 departments of ETH Zurich, graded against the official rubrics, all on the sovereign [inference API](https://docs.cscs.ch/services/inference/api/) at CSCS, the Swiss National Supercomputing Centre.
 
 <figure class="exam-chart">
   <div class="exam-chart-scroll">
 {% include ai-scientist-exam-results.svg %}
   </div>
-  <figcaption>Best open-model score per department, preliminary (November 2026). Pipelines and graders differ per department, so compare within a row, not across rows. Exams: past exams per department, 631 in total.</figcaption>
+  <figcaption>Best open-model score per department, preliminary (November 2026). Pipelines and graders differ per department, so compare within a row, not across rows.</figcaption>
 </figure>
 
-- **Top open models already score about 90%** on text-based exam questions in most departments.
-- **Figures cost the most.** On questions with figures, scores drop by 15 to 20%, and no model can yet draw an answer.
-- **Harness lift shrinks as models get stronger.** Weaker models gain up to +21% from tools, plans or extra calls. Once a model is above 85%, the lift is about zero.
-- **Automatic graders work, with checks.** LLM graders came within 3% of hand-checked grades, but they can be gamed: models write longer answers to collect rubric points.
+Top open models already score about 90% on text-based questions; the gap is in figures and drawn answers.
 
-Open models tested: GLM 5.3 Flash (320B), DeepSeek V4.1 Flash (552B), Qwen 3.6 / 3.8 (27–35B), Nemotron 3 Super (120B), Gemma 4 (31B), Kimi K2.7 (1T), Mistral Small 3.2 (24B), Apertus 1.5 (8B, 70B), gpt-oss (120B).
-
-We are now working on:
-
-- **Simulation-based verifiers.** Turning the code sandboxes from tools into checks backed by domain simulators, such as circuit simulation and finite elements, validated with the departments' experts.
-- **Training, not only testing.** Using these verifiable rewards to train open models with reinforcement learning on CSCS.
-- **Design outputs and longer tasks.** Giving models drawing and plotting tools, and letting long answers continue past time limits.
-
-<details class="exam-contributors"><summary>Contributors</summary>A. Devos (lead), B. Bhawana, L. Borovina, L. Charvillat, K. Chau, L. Chimienti, V. Ciuperceanu, B. Croso, M. Di Sabatino, S. Ergatoudi, A. Fauret, E. Felvinczi, Q. Gao, T. Hamprecht, L. Hof, N. Jungck, J. Lafuente Baeza, T. Le Fur, M. Llull, K. Mandon, I. Popescu, A. L. Ravi Shankar Geetha, W. Remy, P. Rheinboldt, D. Russica, D. Švažas, K. Sycheva, R. Tipurita, D. Vuijk, Y. Yang, M. Yavorskyi, A. Zghal, X. Zhan, Q. Zheng.</details>
+<div class="course-links study-link"><a class="btn z-depth-0" href="/projects/aiscientist/exam-benchmark/">Read the full benchmark: setup, ablations, and next steps →</a></div>
 
 ## Design choices
 

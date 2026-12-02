@@ -1854,3 +1854,56 @@ ul.references {
     }
   }
 }
+
+// Section links: a "#" after each heading that appears on hover (see common.js)
+
+.heading-anchor {
+  margin-left: 0.4em;
+  color: var(--global-text-color-light);
+  font-weight: 400;
+  text-decoration: none;
+  opacity: 0;
+  transition: opacity 0.15s ease-in-out;
+
+  &:hover,
+  &:focus {
+    color: var(--global-theme-color);
+    text-decoration: none;
+    opacity: 1;
+  }
+}
+
+h2:hover > .heading-anchor,
+h3:hover > .heading-anchor,
+h4:hover > .heading-anchor {
+  opacity: 1;
+}
+
+@media (hover: none) {
+  .heading-anchor {
+    opacity: 0.5; // no hover on touch screens, so keep it faintly visible
+  }
+}
+
+// AI Scientist: link from the project page to the full exam benchmark, and back
+
+.course-links.study-link {
+  margin: 0.5rem 0 1.75rem;
+
+  a.btn {
+    font-size: 0.9rem;
+    padding: 0.4rem 1.1rem;
+    color: #fff;
+    background-color: var(--global-theme-color);
+    border-color: var(--global-theme-color);
+
+    &:hover {
+      color: #fff;
+      opacity: 0.85;
+    }
+  }
+}
+
+.study-back {
+  font-size: 0.9rem;
+}
