@@ -50,7 +50,7 @@ Each step of the loop has been done by hand before, including in our own earlier
 
 How good are open models at the questions each field asks its own students? We benchmarked open-weight models on 631 past exams from all 16 ETH departments, graded automatically against the official solutions and rubrics, and measured how much a harness (tools, plans, retrieval, extra calls) adds.
 
-Why only open models? The exams are private: only ETH students and staff can access them, and they are not published. Sending them to commercial model APIs would take them outside ETH, and they could end up in a provider's training data, which would contaminate the benchmark. So every model runs on academic infrastructure instead: the sovereign inference API for open models at CSCS, the Swiss National Supercomputing Centre (part of ETH Zurich), and ETH's Euler cluster.
+Why only open models? The exams are private: only ETH students and staff can access them, and they are not published. Sending them to commercial model APIs would take them outside ETH, and they could end up in a provider's training data, which would contaminate the benchmark. So every model runs on academic infrastructure instead: the sovereign inference API for open models at CSCS, the Swiss National Supercomputing Centre.
 
 <figure class="exam-chart">
   <div class="exam-chart-scroll">
