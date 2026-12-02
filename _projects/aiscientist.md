@@ -48,13 +48,13 @@ Each step of the loop has been done by hand before, including in our own earlier
 
 ## First results: ETH exams across 16 departments
 
-How good are open models at the questions each field asks its own students? In the autumn 2026 [Data Science Lab](/teaching/), 16 student teams each took one ETH department. They benchmarked open-weight models on that department's past exams, graded automatically against the official solutions and rubrics, and built harnesses (tools, plans, retrieval, extra calls) around the models.
+How good are open models at the questions each field asks its own students? We benchmarked open-weight models on 631 past exams from all 16 ETH departments, graded automatically against the official solutions and rubrics, and measured how much a harness (tools, plans, retrieval, extra calls) adds.
 
 <figure class="exam-chart">
   <div class="exam-chart-scroll">
 {% include ai-scientist-exam-results.svg %}
   </div>
-  <figcaption>Best open-model score per department, preliminary (November 2026). Each team uses its own pipeline and grader, so compare within a row, not across rows. Exams: exams in each team's dataset, 631 in total.</figcaption>
+  <figcaption>Best open-model score per department, preliminary (November 2026). Pipelines and graders differ per department, so compare within a row, not across rows. Exams: past exams per department, 631 in total.</figcaption>
 </figure>
 
 - **Top open models already score about 90%** on text-based exam questions in most departments.
@@ -64,7 +64,7 @@ How good are open models at the questions each field asks its own students? In t
 
 Open models tested: GLM 5.3 Flash (320B), DeepSeek V4.1 Flash (552B), Qwen 3.6 / 3.8 (27–35B), Nemotron 3 Super (120B), Gemma 4 (31B), Kimi K2.7 (1T), Mistral Small 3.2 (24B), Apertus 1.5 (8B, 70B), gpt-oss (120B).
 
-<p class="exam-contributors">A. Devos (lead), B. Bhawana, L. Borovina, L. Charvillat, K. Chau, L. Chimienti, V. Ciuperceanu, B. Croso, M. Di Sabatino, S. Ergatoudi, A. Fauret, E. Felvinczi, Q. Gao, T. Hamprecht, L. Hof, N. Jungck, J. Lafuente Baeza, T. Le Fur, M. Llull, K. Mandon, I. Popescu, A. L. Ravi Shankar Geetha, W. Remy, P. Rheinboldt, D. Russica, D. Švažas, K. Sycheva, R. Tipurita, D. Vuijk, Y. Yang, M. Yavorskyi, A. Zghal, X. Zhan, Q. Zheng.</p>
+<details class="exam-contributors"><summary>Contributors</summary>A. Devos (lead), B. Bhawana, L. Borovina, L. Charvillat, K. Chau, L. Chimienti, V. Ciuperceanu, B. Croso, M. Di Sabatino, S. Ergatoudi, A. Fauret, E. Felvinczi, Q. Gao, T. Hamprecht, L. Hof, N. Jungck, J. Lafuente Baeza, T. Le Fur, M. Llull, K. Mandon, I. Popescu, A. L. Ravi Shankar Geetha, W. Remy, P. Rheinboldt, D. Russica, D. Švažas, K. Sycheva, R. Tipurita, D. Vuijk, Y. Yang, M. Yavorskyi, A. Zghal, X. Zhan, Q. Zheng.</details>
 
 ## Design choices
 

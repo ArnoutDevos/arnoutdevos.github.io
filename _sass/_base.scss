@@ -1684,8 +1684,13 @@ ul.references {
 }
 
 .exam-contributors {
+  margin-bottom: 1rem;
   font-size: 0.85rem;
   color: var(--global-text-color-light);
+
+  summary {
+    cursor: pointer;
+  }
 }
 
 // Homepage motto in the subtitle: inline on wide screens, its own line on phones
