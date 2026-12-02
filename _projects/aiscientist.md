@@ -62,8 +62,15 @@ Why only open models? The exams are private: only ETH students and staff can acc
 - **Top open models already score about 90%** on text-based exam questions in most departments.
 - **Figures cost the most.** On questions with figures, scores drop by 15 to 20%, and no model can yet draw an answer.
 - **Harness lift shrinks as models get stronger.** Weaker models gain up to +21% from tools, plans or extra calls. Once a model is above 85%, the lift is about zero.
+- **Automatic graders work, with checks.** LLM graders came within 3% of hand-checked grades, but they can be gamed: models write longer answers to collect rubric points.
 
 Open models tested: GLM 5.3 Flash (320B), DeepSeek V4.1 Flash (552B), Qwen 3.6 / 3.8 (27–35B), Nemotron 3 Super (120B), Gemma 4 (31B), Kimi K2.7 (1T), Mistral Small 3.2 (24B), Apertus 1.5 (8B, 70B), gpt-oss (120B).
+
+We are now working on:
+
+- **Simulation-based verifiers.** Turning the code sandboxes from tools into checks backed by domain simulators, such as circuit simulation and finite elements, validated with the departments' experts.
+- **Training, not only testing.** Using these verifiable rewards to train open models with reinforcement learning on CSCS.
+- **Design outputs and longer tasks.** Giving models drawing and plotting tools, and letting long answers continue past time limits.
 
 <details class="exam-contributors"><summary>Contributors</summary>A. Devos (lead), B. Bhawana, L. Borovina, L. Charvillat, K. Chau, L. Chimienti, V. Ciuperceanu, B. Croso, M. Di Sabatino, S. Ergatoudi, A. Fauret, E. Felvinczi, Q. Gao, T. Hamprecht, L. Hof, N. Jungck, J. Lafuente Baeza, T. Le Fur, M. Llull, K. Mandon, I. Popescu, A. L. Ravi Shankar Geetha, W. Remy, P. Rheinboldt, D. Russica, D. Švažas, K. Sycheva, R. Tipurita, D. Vuijk, Y. Yang, M. Yavorskyi, A. Zghal, X. Zhan, Q. Zheng.</details>
 
